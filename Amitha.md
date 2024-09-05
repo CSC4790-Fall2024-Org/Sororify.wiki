@@ -1,13 +1,29 @@
-[Sep 8 - Sep 14](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#sep-8---sep-14)
-[Sep 15 - Sep 21](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#sep-15---sep-21)
-[Sep 22 - Sep 28](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#sep-22---sep-28)
-[Sep 29 - Oct 5](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#sep-29---oct-5)
-[Oct 6 - Oct 12](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#oct-6---oct-12)
-[Oct 13 - Oct 19](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#oct-13---oct-19)
-[Oct 20 - Oct 26](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#oct-20---oct-26)
-[Oct 27 - Nov 2](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#oct-27---nov-2)
-[Nov 3 - Nov 9](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#nov-3---nov-9)
-[Nov 10 - Nov 16](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#nov-10---nov-16)
-[Nov 17 - Nov 23](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#nov-17---nov-23)
-[Nov 24 - Nov 30](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#nov-24---nov-30)
-[Dec 1 - Dec 7](https://github.com/CSC4790-Fall2024-Org/Sororify/wiki/Moriah#dec-1---dec-7)
+## Sep 8 - Sep 14
+
+## Sep 15 - Sep 21
+
+## Sep 22 - Sep 28
+
+## Sep 29 - Oct 5
+
+## Oct 6 - Oct 12
+
+## Oct 13 - Oct 19
+
+Fall Break, no status needed
+
+## Oct 20 - Oct 26
+
+## Oct 27 - Nov 2
+
+## Nov 3 - Nov 9
+
+## Nov 10 - Nov 16
+
+## Nov 17 - Nov 23
+
+## Nov 24 - Nov 30
+
+Thanksgiving Break, no status needed
+
+## Dec 1 - Dec 7
