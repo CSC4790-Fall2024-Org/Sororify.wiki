@@ -9,7 +9,7 @@ Continued development for this semester:
 Has access to completing the PNM survey only
 - Role 2: Current Sister (Recruiter)
 Has access to completing the Sister survey only
--- Role 3: Recruitment Administration
+- Role 3: Recruitment Administration
 Has ability to input the desired size of a "bump group": number of sisters and number of PNMs
 Has ability to hard-input a desired PNM-sister match
 Has sole ability to view the final bump group results
