@@ -7,9 +7,9 @@ Continued development for this semester:
 2. Adding Roles-Based Access to the react frontend
 - Role 1: PNM <br/>
 Has access to completing the PNM survey only
-- Role 2: Current Sister (Recruiter) 
+- Role 2: Current Sister (Recruiter) <br/>
 Has access to completing the Sister survey only
-- Role 3: Recruitment Administration
+- Role 3: Recruitment Administration <br/>
 Has ability to input the desired size of a "bump group": number of sisters and number of PNMs
 Has ability to hard-input a desired PNM-sister match
 Has sole ability to view the final bump group results
