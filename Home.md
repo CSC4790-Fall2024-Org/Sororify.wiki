@@ -10,6 +10,6 @@ Has access to completing the PNM survey only
 - Role 2: Current Sister (Recruiter) <br/>
 Has access to completing the Sister survey only
 - Role 3: Recruitment Administration <br/>
-Has ability to input the desired size of a "bump group": number of sisters and number of PNMs
-Has ability to hard-input a desired PNM-sister match
-Has sole ability to view the final bump group results
+Has ability to input the desired size of a "bump group": number of sisters and number of PNMs <br/>
+Has ability to hard-input a desired PNM-sister match <br/>
+Has sole ability to view the final bump group results <br/>
