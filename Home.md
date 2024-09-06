@@ -5,11 +5,11 @@ Continued development for this semester:
 1. Addition of a database so that users only submit the survey once and their traits are stored. This also will remove the manual step of downloading the JSON file and running it through the python code by hand.
 
 2. Adding Roles-Based Access to the react frontend
-- Role 1: PNM 
--- Has access to completing the PNM survey only
+- Role 1: PNM <br/>
+Has access to completing the PNM survey only
 - Role 2: Current Sister (Recruiter) 
--- Has access to completing the Sister survey only
+Has access to completing the Sister survey only
 - Role 3: Recruitment Administration
---Has ability to input the desired size of a "bump group": number of sisters and number of PNMs
---Has ability to hard-input a desired PNM-sister match
---Has sole ability to view the final bump group results
+Has ability to input the desired size of a "bump group": number of sisters and number of PNMs
+Has ability to hard-input a desired PNM-sister match
+Has sole ability to view the final bump group results
