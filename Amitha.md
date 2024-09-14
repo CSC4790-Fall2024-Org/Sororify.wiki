@@ -1,7 +1,9 @@
 ## Sep 8 - Sep 14
 
-What you accomplished last week: 
-What you’re aiming to do next week: 
+What you accomplished last week: two team meetings, determined and documented different roles users will have and the project workflow, researched Django a little. 
+
+What you’re aiming to do next week: Front-end development for admin page and chapter admins. 
+
 Any blockers you are facing: 
 
 
