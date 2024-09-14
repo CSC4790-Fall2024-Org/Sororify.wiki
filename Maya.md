@@ -1,7 +1,7 @@
 ## Sep 8 - Sep 14
 * What I did this week: discussed next steps for project, researched django and api capabilities
-* What I plan for next week: after db connection is established, make edits to backend algorithm
-* Blockers: 
+* What I plan for next week: after db connection is established, configure different urls for RBAC
+* Blockers faced: knowing what steps needed to come first
 ## Sep 15 - Sep 21
 
 ## Sep 22 - Sep 28
