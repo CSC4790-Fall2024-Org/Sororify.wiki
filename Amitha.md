@@ -1,5 +1,10 @@
 ## Sep 8 - Sep 14
 
+What you accomplished last week: 
+What you’re aiming to do next week: 
+Any blockers you are facing: 
+
+
 ## Sep 15 - Sep 21
 
 ## Sep 22 - Sep 28
