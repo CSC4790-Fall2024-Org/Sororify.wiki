@@ -1,4 +1,9 @@
 ## Sep 8 - Sep 14
+What you accomplished last week: Started messing with Django and successfully set up a basic log in page on a new branch juat to play around, coordinated with teammates, and researched how we will integrate MongoDB with Django
+
+What you’re aiming to do next week: Get MongoDB fully linked with Django so that we can have a functioning log in page, saving user info in the DB
+
+Any blockers you are facing: I had some trouble getting MongoDB to work with Django (using Djongo) since Mongo isn't one of the "built in" databases with compatibility for Django, so I'm trying to resolve that issue.
 
 ## Sep 15 - Sep 21
 
