@@ -4,7 +4,7 @@ What you accomplished last week: two team meetings, determined and documented di
 
 What you’re aiming to do next week: Front-end development for admin page and chapter admins. 
 
-Any blockers you are facing: 
+Any blockers you are facing: Scope of work and assigning stories while researching what is required for django and database work. 
 
 
 ## Sep 15 - Sep 21
