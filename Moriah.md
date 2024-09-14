@@ -1,4 +1,7 @@
 ## Sep 8 - Sep 14
+This week: Researched structure of database triggers, two team meetings <br/>
+Next week: Significant contributions towards database integration <br/>
+Blockers: Struggling to know how to get started, order and scope of tasks <br/>
 ## Sep 15 - Sep 21
 ## Sep 22 - Sep 28
 ## Sep 29 - Oct 5
