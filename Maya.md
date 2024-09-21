@@ -3,7 +3,9 @@
 * What I plan for next week: after db connection is established, configure different urls for RBAC
 * Blockers faced: knowing what steps needed to come first
 ## Sep 15 - Sep 21
-
+* What I did this week: two team meetings for troubleshooting, creating serializers, researching axios
+* What I plan for next week: work on api and endpoint creation
+* Blockers faced: choosing what db to use, then establishing connection
 ## Sep 22 - Sep 28
 
 ## Sep 29 - Oct 5
