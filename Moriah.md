@@ -3,6 +3,9 @@ This week: Researched structure of database triggers, two team meetings <br/>
 Next week: Significant contributions towards database integration <br/>
 Blockers: Struggling to know how to get started, order and scope of tasks <br/>
 ## Sep 15 - Sep 21
+This week: Research and attempted implementation of Oracle SQL database (aborted due to unforeseen fees) <br/>
+Next week: Programming of database logic and modification of original python algorithm <br/>
+Blockers: Genuinely could not figure out which type of database to use and how to create it <br/>
 ## Sep 22 - Sep 28
 ## Sep 29 - Oct 5
 ## Oct 6 - Oct 12
