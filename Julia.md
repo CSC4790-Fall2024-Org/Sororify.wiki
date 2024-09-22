@@ -2,10 +2,16 @@
 * What you accomplished last week: Team meeting, break up tasks, research on MongoDB capabilities, and how to use it.
 * What you’re aiming to do next week: Connect Django with MongoDB, or a different DB depending on group consensus and configure admin capabilities.
 * Any blockers you are facing: Knowing what aspect of the project to start with, and meeting for office hours helped clear that blocker up.
+
+jdob: ✅ 
+
 ## Sep 15 - Sep 21
 * What you accomplished last week: Created MongoDB cluster, troubleshooted connected it to Django, attempted to set up Firebase and was unsuccessful.
 * What you’re aiming to do next week: Set up the database schema to match the survey results structure
 * Any blockers you are facing: Connecting Django to MongoDB was a challenge, but finally got them to connect to each other
+
+jdob: ✅ 
+
 ## Sep 22 - Sep 28
 
 ## Sep 29 - Oct 5
