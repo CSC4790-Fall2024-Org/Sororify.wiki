@@ -6,6 +6,7 @@ What you’re aiming to do next week: Front-end development for admin page and c
 
 Any blockers you are facing: Scope of work and assigning stories while researching what is required for django and database work. 
 
+jdob: ✅ 
 
 ## Sep 15 - Sep 21
 What you accomplished last week: created 7 other surveys so they are ready for RBAC with Django, two team meetings, troubleshooting and researching databases. 
@@ -13,6 +14,8 @@ What you accomplished last week: created 7 other surveys so they are ready for R
 What you are aiming to do next week: goal is to create the endpoints for each survey to write to the database and hopefully read and run the algorithm. 2) look into RBAC through Django and google sign on
 
 Blockers: getting the database up and running, researching other feasible options other than Django (there were none) 
+
+jdob: ✅ 
 
 ## Sep 22 - Sep 28
 
