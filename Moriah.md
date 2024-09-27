@@ -13,6 +13,10 @@ Blockers: Genuinely could not figure out which type of database to use and how t
 jdob: ✅ 
 
 ## Sep 22 - Sep 28
+This week: Parsed data from MongoDB get request, formatted it nicely in HTML, added onClick <br/>
+Next week: Get PNM matches to display instead of survey inputs, display nicely <br/>
+Blockers: No significant blockers this week, just a very busy week otherwise so hard to devote time to the project <br/>
+
 ## Sep 29 - Oct 5
 ## Oct 6 - Oct 12
 ## Oct 13 - Oct 19
