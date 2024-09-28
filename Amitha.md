@@ -18,6 +18,13 @@ Blockers: getting the database up and running, researching other feasible option
 jdob: ✅ 
 
 ## Sep 22 - Sep 28
+What you accomplished last week: 1) Created the parametrized fetch request to get each sorority survey 
+2) created the final chapter admin survey that fills out bump groups (+ expected people to fill out the survey)
+3) created a new page results which will serve as the central page to manage their chapter '
+4) this page now fetchs the survey the admin submitted and compares with the surveys that have been submitted and tracks if participants have finished the survey yet. If they have you can click their names to see their results. 
+
+What you hope to accomplish next week: Run the algorithm and make the data from the survey compatible!! Possible sign on 
+Blockers: none databasewise anymore but I still cant figure out why only my computer wont let me run django server?? Later problem when I start to work on django things. 
 
 ## Sep 29 - Oct 5
 
