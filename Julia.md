@@ -14,9 +14,9 @@ jdob: ✅
 
 ## Sep 22 - Sep 28
 
-What you accomplished last week: Successfully connected the front end React App to the MongoDB database and was able to send and retrieve data.
-What you’re aiming to do next week: split up tasks for incorporating the algorithm and creating the recruitment team page with all the matches 
-Any blockers you are facing: Narrowing down all our ideas into individual tasks for us all
+* What you accomplished last week: Successfully connected the front end React App to the MongoDB database and was able to send and retrieve data.
+* What you’re aiming to do next week: split up tasks for incorporating the algorithm and creating the recruitment team page with all the matches 
+* Any blockers you are facing: Narrowing down all our ideas into individual tasks for us all
 
 ## Sep 29 - Oct 5
 
