@@ -24,6 +24,7 @@ What you accomplished last week: 1) Created the parametrized fetch request to ge
 4) this page now fetchs the survey the admin submitted and compares with the surveys that have been submitted and tracks if participants have finished the survey yet. If they have you can click their names to see their results. 
 
 What you hope to accomplish next week: Run the algorithm and make the data from the survey compatible!! Possible sign on 
+
 Blockers: none databasewise anymore but I still cant figure out why only my computer wont let me run django server?? Later problem when I start to work on django things. 
 
 ## Sep 29 - Oct 5
