@@ -13,6 +13,9 @@ jdob: ✅
 jdob: ✅ 
 
 ## Sep 22 - Sep 28
+* What I did this week: established ability to read and write from database, displaying results
+* What I plan for next week: connect the algorithm to create bump groups
+* Blockers faced: encountered some issue with port numbers for GET/POST request (resolved)
 
 ## Sep 29 - Oct 5
 
