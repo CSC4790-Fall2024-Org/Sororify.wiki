@@ -27,6 +27,8 @@ What you’re aiming to do next week: Create new pages to display survey results
 
 Any blockers you are facing: None at the moment!
 
+jdob: ✅ 
+
 ## Sep 29 - Oct 5
 
 ## Oct 6 - Oct 12
