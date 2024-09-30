@@ -27,6 +27,8 @@ What you hope to accomplish next week: Run the algorithm and make the data from 
 
 Blockers: none databasewise anymore but I still cant figure out why only my computer wont let me run django server?? Later problem when I start to work on django things. 
 
+jdob: ✅ 
+
 ## Sep 29 - Oct 5
 
 ## Oct 6 - Oct 12
