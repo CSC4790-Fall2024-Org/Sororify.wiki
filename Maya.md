@@ -17,6 +17,8 @@ jdob: ✅
 * What I plan for next week: connect the algorithm to create bump groups
 * Blockers faced: encountered some issue with port numbers for GET/POST request (resolved)
 
+jdob: ✅ 
+
 ## Sep 29 - Oct 5
 
 ## Oct 6 - Oct 12
