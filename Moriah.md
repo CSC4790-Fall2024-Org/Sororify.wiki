@@ -17,6 +17,8 @@ This week: Parsed data from MongoDB get request, formatted it nicely in HTML, ad
 Next week: Get PNM matches to display instead of survey inputs, display nicely <br/>
 Blockers: No significant blockers this week, just a very busy week otherwise so hard to devote time to the project <br/>
 
+jdob: ✅ 
+
 ## Sep 29 - Oct 5
 ## Oct 6 - Oct 12
 ## Oct 13 - Oct 19
