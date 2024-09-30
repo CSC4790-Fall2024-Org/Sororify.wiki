@@ -18,6 +18,8 @@ jdob: ✅
 * What you’re aiming to do next week: split up tasks for incorporating the algorithm and creating the recruitment team page with all the matches 
 * Any blockers you are facing: Narrowing down all our ideas into individual tasks for us all
 
+jdob: ✅ 
+
 ## Sep 29 - Oct 5
 
 ## Oct 6 - Oct 12
