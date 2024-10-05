@@ -30,6 +30,11 @@ Blockers: none databasewise anymore but I still cant figure out why only my comp
 jdob: ✅ 
 
 ## Sep 29 - Oct 5
+What you accomplished: Didn't do much this week just a few front-end changes, waiting on some progress from the algorithm work and RBAC. 
+
+What you hope to accomplish next week: have a call tomorrow to hopefully get the algorithm working. Figure out the final front-end view (tasks to be done on the chapter admin side page). Assist with RBAC or sign on if needed
+
+Blockers: none
 
 ## Oct 6 - Oct 12
 
