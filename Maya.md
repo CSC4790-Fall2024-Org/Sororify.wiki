@@ -20,6 +20,9 @@ jdob: ✅
 jdob: ✅ 
 
 ## Sep 29 - Oct 5
+* What I did this week: worked on connecting algorithm, researched switching languages for the algorithm
+* What I plan for next week: continue working to implement the matching algorithm
+* Blockers faced: encountered some blockers when trying to connect the algorithm with the front end, need better documented code for backend vs frontend teams
 
 ## Oct 6 - Oct 12
 
