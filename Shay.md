@@ -30,6 +30,11 @@ Any blockers you are facing: None at the moment!
 jdob: ✅ 
 
 ## Sep 29 - Oct 5
+What you accomplished last week: I started working on fleshing out the roles based access using Django, including making a very basic "sign up" page to assign role levels to users. I have yet to get the users added to Django/our MongoDB, but it's progressing.
+
+What you’re aiming to do next week: With the Grace Hopper Conference this week, I am not anticipating much time for work. However, I have zero plans besides working on this during fall break, so I'll make a log in page hopefully and get some different access for different user levels working.
+
+Any blockers you are facing: I have an error message when trying to submit a new user through my sign up page, but I think it just needs more time and googling.
 
 ## Oct 6 - Oct 12
 
