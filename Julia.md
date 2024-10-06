@@ -21,6 +21,9 @@ jdob: ✅
 jdob: ✅ 
 
 ## Sep 29 - Oct 5
+* What you accomplished last week: Worked on connecting the algorithm to the front end and database, as well as making changes to the front end
+* What you’re aiming to do next week: Create a page for the recruitment team to view matching results and hardcode any changes
+* Any blockers you are facing: Narrowing down all our ideas into individual tasks for us all
 
 ## Oct 6 - Oct 12
 
