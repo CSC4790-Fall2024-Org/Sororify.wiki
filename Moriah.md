@@ -24,6 +24,9 @@ This week: Attempted a parse.py file, then attempted a parse.js file after we le
 Next week: Turn attempts into results lol <br/>
 Blockers: Don't understand frontend enough to effectively create the changes I need to - going to meet with group member who mostly did frontend last year to get a better grasp and be able to code frontend effectively
 
+jdob: ✅ 
+* LOL: "Next week: Turn attempts into results lol"
+
 ## Oct 6 - Oct 12
 ## Oct 13 - Oct 19
 Fall Break, no status needed
