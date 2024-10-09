@@ -25,6 +25,8 @@ jdob: ✅
 * What you’re aiming to do next week: Create a page for the recruitment team to view matching results and hardcode any changes
 * Any blockers you are facing: Narrowing down all our ideas into individual tasks for us all
 
+jdob: ✅ 
+
 ## Oct 6 - Oct 12
 
 ## Oct 13 - Oct 19
