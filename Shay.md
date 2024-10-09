@@ -36,6 +36,8 @@ What you’re aiming to do next week: With the Grace Hopper Conference this week
 
 Any blockers you are facing: I have an error message when trying to submit a new user through my sign up page, but I think it just needs more time and googling.
 
+jdob: ✅ 
+
 ## Oct 6 - Oct 12
 
 ## Oct 13 - Oct 19
