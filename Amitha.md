@@ -34,6 +34,8 @@ What you accomplished: Didn't do much this week just a few front-end changes, wa
 
 What you hope to accomplish next week: have a call tomorrow to hopefully get the algorithm working. Figure out the final front-end view (tasks to be done on the chapter admin side page). Assist with RBAC or sign on if needed
 
+jdob: ✅ 
+
 Blockers: none
 
 ## Oct 6 - Oct 12
