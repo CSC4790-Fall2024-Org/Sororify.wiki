@@ -24,6 +24,8 @@ jdob: ✅
 * What I plan for next week: continue working to implement the matching algorithm
 * Blockers faced: encountered some blockers when trying to connect the algorithm with the front end, need better documented code for backend vs frontend teams
 
+jdob: ✅ 
+
 ## Oct 6 - Oct 12
 
 ## Oct 13 - Oct 19
