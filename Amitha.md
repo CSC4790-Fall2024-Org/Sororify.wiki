@@ -39,6 +39,10 @@ jdob: ✅
 Blockers: none
 
 ## Oct 6 - Oct 12
+What you accomplished: We are all at grace hopper all this week so not a lot, but we met on Monday and got all our data situated so we can continue with the algorithm.
+What you hope to accomplish next week: well basically everything-we need to get the algorithm to run finally which ill format on the front end once maya finishes on the backend side, log on page and RBAC but we feel good to get it done over break and before next sprint
+
+Blockers: none
 
 ## Oct 13 - Oct 19
 
