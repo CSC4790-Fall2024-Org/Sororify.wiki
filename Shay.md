@@ -39,6 +39,12 @@ Any blockers you are facing: I have an error message when trying to submit a new
 jdob: ✅ 
 
 ## Oct 6 - Oct 12
+What you accomplished last week: 
+As predicted, GHC didn't give me a lot of time to do any work. We did meet on Monday to split up work for break, so that was productive. 
+
+What you’re aiming to do next week: Working on fixing my error with RBAC and integrate my solution with Julia's log-in page 
+
+Any blockers you are facing: Just the same issue from last week
 
 ## Oct 13 - Oct 19
 
