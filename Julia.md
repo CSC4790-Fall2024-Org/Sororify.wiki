@@ -29,6 +29,10 @@ jdob: ✅
 
 ## Oct 6 - Oct 12
 
+* What you accomplished last week: Not much because I was attending the Grace Hopper Conference all week.
+* What you’re aiming to do next week: Create a login page for Shay to work with who is working on the RBAC.
+* Any blockers you are facing: No blockers as this time
+
 ## Oct 13 - Oct 19
 
 Fall Break, no status needed
