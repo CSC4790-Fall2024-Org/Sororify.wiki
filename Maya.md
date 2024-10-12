@@ -27,6 +27,9 @@ jdob: ✅
 jdob: ✅ 
 
 ## Oct 6 - Oct 12
+* What I did this week: formatted json data into the correct data structures to send into the algorithm
+* What I plan for next week: determine if we will need to switch language for algorithm to JavaScript, implement matching
+* Blockers faced: ran into blockers surrounding the formatting of the data in the database and how to parse it (resolved)
 
 ## Oct 13 - Oct 19
 
