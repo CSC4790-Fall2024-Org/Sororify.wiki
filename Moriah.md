@@ -28,6 +28,9 @@ jdob: ✅
 * LOL: "Next week: Turn attempts into results lol"
 
 ## Oct 6 - Oct 12
+This week: Parsed PNM data in JavaScript, began conversion of algorithm to JS from Python to be run on the parsed data <br/>
+Next week: Get algorithm to run and display results prettily <br/>
+Blockers: Busy week <br/>
 ## Oct 13 - Oct 19
 Fall Break, no status needed
 ## Oct 20 - Oct 26
