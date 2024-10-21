@@ -31,6 +31,8 @@ jdob: ✅
 * What I plan for next week: determine if we will need to switch language for algorithm to JavaScript, implement matching
 * Blockers faced: ran into blockers surrounding the formatting of the data in the database and how to parse it (resolved)
 
+jdob: ✅ 
+
 ## Oct 13 - Oct 19
 
 Fall Break, no status needed
