@@ -44,6 +44,8 @@ What you hope to accomplish next week: well basically everything-we need to get 
 
 Blockers: none
 
+jdob: ✅ 
+
 ## Oct 13 - Oct 19
 
 Fall Break, no status needed
