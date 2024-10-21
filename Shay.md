@@ -46,6 +46,8 @@ What you’re aiming to do next week: Working on fixing my error with RBAC and i
 
 Any blockers you are facing: Just the same issue from last week
 
+jdob: ✅ 
+
 ## Oct 13 - Oct 19
 
 Fall Break, no status needed
