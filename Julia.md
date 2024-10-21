@@ -33,6 +33,8 @@ jdob: ✅
 * What you’re aiming to do next week: Create a login page for Shay to work with who is working on the RBAC.
 * Any blockers you are facing: No blockers as this time
 
+jdob: ✅ 
+
 ## Oct 13 - Oct 19
 
 Fall Break, no status needed
