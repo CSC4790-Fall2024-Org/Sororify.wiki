@@ -38,6 +38,9 @@ jdob: ✅
 Fall Break, no status needed
 
 ## Oct 20 - Oct 26
+* What I did this week: converted pre-established algorithm to JavaScript, edited data formatting into an onClick and set up percent calculations to be handled to be triggered once data was formatted correctly
+* What I plan for next week: edit results so that name is displayed along with PNM number, parameterize functions in algorithm so it can apply to each sorority (only been working with one so far) 
+* Blockers faced: issues with console not displaying some results correctly
 
 ## Oct 27 - Nov 2
 
