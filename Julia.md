@@ -41,6 +41,10 @@ Fall Break, no status needed
 
 ## Oct 20 - Oct 26
 
+* What you accomplished last week: Sprint demo, helped Shay with RBAV troubleshooting 
+What you’re aiming to do next week: Get RBAC set up
+Any blockers you are facing: this recurring error when trying to create different views 
+
 ## Oct 27 - Nov 2
 
 ## Nov 3 - Nov 9
