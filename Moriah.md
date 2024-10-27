@@ -37,6 +37,9 @@ jdob: ✅
 ## Oct 13 - Oct 19
 Fall Break, no status needed
 ## Oct 20 - Oct 26
+This week: Got the algorithm working! Now PNM matches happen automatically on a button click, the algorithm is in JS, and it will be easily modifiable for all the sororities. <br/>
+Next week: Start to edit algorithm for input from other sororities than KD. <br/>
+Blockers: Lots of troubleshooting for the algorithm (especially using useEffect for the first time) but eventually got it working <br/>
 ## Oct 27 - Nov 2
 ## Nov 3 - Nov 9
 ## Nov 10 - Nov 16
