@@ -52,6 +52,8 @@ Fall Break, no status needed
 
 ## Oct 20 - Oct 26
 
+What I accomplished last week: front end survey, results formatting, and sign up page created
+
 ## Oct 27 - Nov 2
 
 ## Nov 3 - Nov 9
