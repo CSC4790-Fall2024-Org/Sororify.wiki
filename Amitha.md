@@ -53,7 +53,9 @@ Fall Break, no status needed
 ## Oct 20 - Oct 26
 
 What I accomplished last week: parse the results from the survey + algorithm for front end, and sign up page created
+
 What I hope to accomplish next week: I need to get involved with RBAC or cookies to track history of sign in 
+
 Blockers: my Django doesn't work and it seems like I finally need to address it
 
 ## Oct 27 - Nov 2
