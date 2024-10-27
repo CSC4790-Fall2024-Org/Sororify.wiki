@@ -53,11 +53,11 @@ jdob: ✅
 Fall Break, no status needed
 
 ## Oct 20 - Oct 26
-What you accomplished last week: Started messing with Django and successfully set up a basic log in page on a new branch juat to play around, coordinated with teammates, and researched how we will integrate MongoDB with Django
+What you accomplished last week: Created pic carousel on front end, messed w rbac some more
 
-What you’re aiming to do next week: Get MongoDB fully linked with Django so that we can have a functioning log in page, saving user info in the DB
+What you’re aiming to do next week: RBAC has to get fully integrated and done
 
-Any blockers you are facing: I had some trouble getting MongoDB to work with Django (using Djongo) since Mongo isn't one of the "built in" databases with compatibility for Django, so I'm trying to resolve that issue.
+Any blockers you are facing: Django/frontend/backend connections are frustrating
 
 ## Oct 27 - Nov 2
 
