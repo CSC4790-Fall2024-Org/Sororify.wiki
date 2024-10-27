@@ -54,7 +54,7 @@ Fall Break, no status needed
 
 What I accomplished last week: parse the results from the survey + algorithm for front end, and sign up page created
 
-What I hope to accomplish next week: I need to get involved with RBAC or cookies to track history of sign in 
+What I hope to accomplish next week: I need to get involved with RBAC or cookies to track history of survey completion 
 
 Blockers: my Django doesn't work and it seems like I finally need to address it
 
