@@ -59,6 +59,8 @@ What you’re aiming to do next week: RBAC has to get fully integrated and done
 
 Any blockers you are facing: Django/frontend/backend connections are frustrating
 
+jdob: ✅ 
+
 ## Oct 27 - Nov 2
 
 ## Nov 3 - Nov 9
