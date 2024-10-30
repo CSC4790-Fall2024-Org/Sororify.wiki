@@ -42,6 +42,8 @@ Fall Break, no status needed
 * What I plan for next week: edit results so that name is displayed along with PNM number, parameterize functions in algorithm so it can apply to each sorority (only been working with one so far) 
 * Blockers faced: issues with console not displaying some results correctly
 
+jdob: ✅ 
+
 ## Oct 27 - Nov 2
 
 ## Nov 3 - Nov 9
