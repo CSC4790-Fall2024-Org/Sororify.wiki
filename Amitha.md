@@ -58,6 +58,8 @@ What I hope to accomplish next week: I need to get involved with RBAC or cookies
 
 Blockers: my Django doesn't work and it seems like I finally need to address it
 
+jdob: ✅ 
+
 ## Oct 27 - Nov 2
 
 ## Nov 3 - Nov 9
