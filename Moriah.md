@@ -44,6 +44,9 @@ Blockers: Lots of troubleshooting for the algorithm (especially using useEffect 
 jdob: ✅ 
 
 ## Oct 27 - Nov 2
+This week: Began work on a front end mockup design so that the website looks more “real” and professional <br/>
+Next week: Finish the mock up and support team members in next steps including front end design implementation <br/>
+Blockers: Some things with algorithm at a standstill just because of the necessary order of steps <br/>
 ## Nov 3 - Nov 9
 ## Nov 10 - Nov 16
 ## Nov 17 - Nov 23
