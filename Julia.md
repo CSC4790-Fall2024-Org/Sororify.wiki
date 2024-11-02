@@ -49,6 +49,10 @@ jdob: ✅
 
 ## Oct 27 - Nov 2
 
+* What you accomplished last week: Troubleshooting with RBAC and watching a lot of videos about Django. 
+* What you’re aiming to do next week: Get more RBAC capabilities and create views
+* Any blockers you are facing: so many errors with django but I will persevere.
+
 ## Nov 3 - Nov 9
 
 ## Nov 10 - Nov 16
