@@ -45,6 +45,9 @@ Fall Break, no status needed
 jdob: ✅ 
 
 ## Oct 27 - Nov 2
+* What I did this week: edited finalMatches so that full name can be displayed along with PNM number and percent match
+* What I plan for next week: parameterize functions in algorithm to apply for all sororities
+* Blockers faced: didn't have much time this week, more progress to come next week 
 
 ## Nov 3 - Nov 9
 
