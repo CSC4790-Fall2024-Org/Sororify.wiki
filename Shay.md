@@ -62,6 +62,11 @@ Any blockers you are facing: Django/frontend/backend connections are frustrating
 jdob: ✅ 
 
 ## Oct 27 - Nov 2
+What you accomplished last week: After many hours of struggling, I was able to get user credentials added into the MongoDB. I added a sign in page that matches the sign up page, and the sign up page throws an error if you try and make an account with a previously used email.
+
+What you’re aiming to do next week: Still working on full-fledged rbac
+
+Any blockers you are facing: For now, none. Although Django and Mongo don't play very nice together, so we'll see how long that lasts.
 
 ## Nov 3 - Nov 9
 
