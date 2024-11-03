@@ -61,6 +61,9 @@ Blockers: my Django doesn't work and it seems like I finally need to address it
 jdob: ✅ 
 
 ## Oct 27 - Nov 2
+What I accomplished last week: started working on dashboard feature for highest level admin because can't work on RBAC
+What I hope to accomplish next week: get close to finishing/finish the dashboard, redesign results page
+Blockers: none
 
 ## Nov 3 - Nov 9
 
