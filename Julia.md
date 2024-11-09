@@ -55,6 +55,10 @@ jdob: ✅
 
 ## Nov 3 - Nov 9
 
+* What you accomplished last week: Got the sign in page functioning with verification against the database using django.
+* What you’re aiming to do next week: Create views using Django based on role when signing in.
+* Any blockers you are facing: None at this time.
+
 ## Nov 10 - Nov 16
 
 ## Nov 17 - Nov 23
