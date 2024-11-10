@@ -50,6 +50,9 @@ jdob: ✅
 * Blockers faced: didn't have much time this week, more progress to come next week 
 
 ## Nov 3 - Nov 9
+* What I did this week: parameterized functions in algorithm so they can apply to all sororities
+* What I plan for next week: enter more data into database, discuss how to format infoPage results in the db to account for different sororities
+* Blockers faced: didn't have all the data required in infoPage collection to test enough
 
 ## Nov 10 - Nov 16
 
