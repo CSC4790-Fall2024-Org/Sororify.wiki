@@ -67,12 +67,16 @@ What I hope to accomplish next week: get close to finishing/finish the dashboard
 
 Blockers: none
 
+jdob: ✅ 
+
 ## Nov 3 - Nov 9
 What I accomplished last week: Implemented Moriah's figma wireframes to completely update the website front-end, created new surveys for each chapters bump groups so Maya can parametize further and test. 
 
 What I Hope to accomplish last week: Going to continue with dashboard as I put it on hold for front-end changes.
 
 Blockers: none 
+
+jdob: ✅ 
 
 ## Nov 10 - Nov 16
 
