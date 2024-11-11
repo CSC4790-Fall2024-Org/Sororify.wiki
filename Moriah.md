@@ -47,10 +47,16 @@ jdob: ✅
 This week: Began work on a front end mockup design so that the website looks more “real” and professional <br/>
 Next week: Finish the mock up and support team members in next steps including front end design implementation <br/>
 Blockers: Some things with algorithm at a standstill just because of the necessary order of steps <br/>
+
+jdob: ✅ 
+
 ## Nov 3 - Nov 9
 This week: Created mockup for front end design & vetted it with group members, populated KKG survey with data for testing and demos, edited current surveys to match new front end theme <br/>
 Next week: Populate another survey (likely Aphi), contribute to algorithm modifications according to new RBAC breakthroughs <br/>
 Blockers: None of note <br/>
+
+jdob: ✅ 
+
 ## Nov 10 - Nov 16
 ## Nov 17 - Nov 23
 ## Nov 24 - Nov 30
