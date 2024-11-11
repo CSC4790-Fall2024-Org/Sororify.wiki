@@ -70,11 +70,11 @@ Any blockers you are facing: For now, none. Although Django and Mongo don't play
 
 ## Nov 3 - Nov 9
 
-What you accomplished last week: After many hours of struggling, I was able to get user credentials added into the MongoDB. I added a sign in page that matches the sign up page, and the sign up page throws an error if you try and make an account with a previously used email.
+What you accomplished last week: I finally got rbac working. Now, if a member signs in, they see the full range of options. If a PNM signs in, they only see the PNM survey
 
-What you’re aiming to do next week: Still working on full-fledged rbac
+What you’re aiming to do next week: Get some feedback from the team and make improvements as needed
 
-Any blockers you are facing: For now, none. Although Django and Mongo don't play very nice together, so we'll see how long that lasts.
+Any blockers you are facing: None!
 
 ## Nov 10 - Nov 16
 
