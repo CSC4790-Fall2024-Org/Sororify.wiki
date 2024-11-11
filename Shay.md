@@ -68,6 +68,8 @@ What you’re aiming to do next week: Still working on full-fledged rbac
 
 Any blockers you are facing: For now, none. Although Django and Mongo don't play very nice together, so we'll see how long that lasts.
 
+jdob: ✅ 
+
 ## Nov 3 - Nov 9
 
 What you accomplished last week: I finally got rbac working. Now, if a member signs in, they see the full range of options. If a PNM signs in, they only see the PNM survey
@@ -75,6 +77,8 @@ What you accomplished last week: I finally got rbac working. Now, if a member si
 What you’re aiming to do next week: Get some feedback from the team and make improvements as needed
 
 Any blockers you are facing: None!
+
+jdob: ✅ 
 
 ## Nov 10 - Nov 16
 
