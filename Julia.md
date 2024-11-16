@@ -64,6 +64,9 @@ jdob: ✅
 jdob: ✅ 
 
 ## Nov 10 - Nov 16
+What you accomplished last week: Added navigation feature, working on new error regarding database retrieval.
+What you’re aiming to do next week: Fix that error with the database, keep working on views. 
+Any blockers you are facing: This error I have alluded to. 
 
 ## Nov 17 - Nov 23
 
