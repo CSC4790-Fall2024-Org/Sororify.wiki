@@ -81,6 +81,11 @@ Any blockers you are facing: None!
 jdob: ✅ 
 
 ## Nov 10 - Nov 16
+What you accomplished last week: I added a dropdown on the signup page to choose your chapter. I want to have that only show up if you select "member" as your role, but for now it comes up for everyone. I tried for a super long time to retrieve the chapter from either django or mongo, since I see it is stored in both, but something with the server is not working.
+
+What you’re aiming to do next week: Successfully retrieve the chapter so that users are restricted to seeing only their chapter survey, and add a pin system for user authentication upon signing up
+
+Any blockers you are facing: Just the server thing, but Julia is helping to troubleshoot
 
 ## Nov 17 - Nov 23
 
