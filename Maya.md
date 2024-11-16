@@ -59,6 +59,9 @@ jdob: ✅
 jdob: ✅ 
 
 ## Nov 10 - Nov 16
+* What I did this week: more data into db, testing and tweaking algorithm for different sororities
+* What I plan for next week: address blockers, disuss with Moriah
+* Blockers faced: running into issues with infoPage when there is more than one entry in the db
 
 ## Nov 17 - Nov 23
 
