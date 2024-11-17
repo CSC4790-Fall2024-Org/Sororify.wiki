@@ -79,6 +79,11 @@ Blockers: none
 jdob: ✅ 
 
 ## Nov 10 - Nov 16
+What I accomplished this week: didn't make a lot of progress but worked on dashboard a little more. 
+
+What I hope to accomplish next week: Need to figure out how to send the data entered from my new page to the database and fetch it.  
+
+Blockers: Now that shay merged her changes and we have rbac working i really need django to run or i can't edit any pages that are restricted 
 
 ## Nov 17 - Nov 23
 
