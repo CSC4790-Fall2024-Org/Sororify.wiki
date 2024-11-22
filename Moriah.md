@@ -61,6 +61,9 @@ jdob: ✅
 This week: Completed KKG surveys and some Aphi surveys, completed KKG bump group survey (which means KKG is ready to be fed into algorithm). Also did front-end HTML/CSS work on creating a key for what is a good/bad % match. <br/>
 Next week: Finish Aphi member and bump group surveys, collaborate with Maya on algorithm <br/>
 Blockers: Issues with RBAC, but were resolved <br/>
+
+jdob: ✅ 
+
 ## Nov 17 - Nov 23
 ## Nov 24 - Nov 30
 Thanksgiving Break, no status needed
