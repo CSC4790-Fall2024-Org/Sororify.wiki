@@ -85,6 +85,8 @@ What I hope to accomplish next week: Need to figure out how to send the data ent
 
 Blockers: Now that shay merged her changes and we have rbac working i really need django to run or i can't edit any pages that are restricted 
 
+jdob: ✅ 
+
 ## Nov 17 - Nov 23
 
 ## Nov 24 - Nov 30
