@@ -87,6 +87,8 @@ What you’re aiming to do next week: Successfully retrieve the chapter so that 
 
 Any blockers you are facing: Just the server thing, but Julia is helping to troubleshoot
 
+jdob: ✅ 
+
 ## Nov 17 - Nov 23
 
 ## Nov 24 - Nov 30
