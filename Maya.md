@@ -63,6 +63,8 @@ jdob: ✅
 * What I plan for next week: address blockers, disuss with Moriah
 * Blockers faced: running into issues with infoPage when there is more than one entry in the db
 
+jdob: ✅ 
+
 ## Nov 17 - Nov 23
 
 ## Nov 24 - Nov 30
