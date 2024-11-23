@@ -88,6 +88,12 @@ Blockers: Now that shay merged her changes and we have rbac working i really nee
 jdob: ✅ 
 
 ## Nov 17 - Nov 23
+What I accomplished this week: i am almost done the dashboard page with a chart to add chapter Admins and some analytics graphs, just have one line chart left that's giving me trouble. 
+
+What I hope to accomplish next week: Shay and I are meeting to hopefully finalize rbac this weekend by reading in the pins i put in the other section of the db and integrating with what shay has in Django. Finish final styling changes. 
+
+Blockers: none
+
 
 ## Nov 24 - Nov 30
 
