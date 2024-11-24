@@ -65,6 +65,9 @@ Blockers: Issues with RBAC, but were resolved <br/>
 jdob: ✅ 
 
 ## Nov 17 - Nov 23
+This week: Collab with Maya to troubleshoot algorithm, collab with Amitha to troubleshoot Dashboard page logistics, investigate method to prevent the same user from filling out a survey twice <br/>
+Next week: Implement those restrictions mentioned above <br/>
+Blockers: Time management and RBAC <br/>
 ## Nov 24 - Nov 30
 Thanksgiving Break, no status needed
 ## Dec 1 - Dec 7
