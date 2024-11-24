@@ -66,7 +66,7 @@ jdob: ✅
 jdob: ✅ 
 
 ## Nov 17 - Nov 23
-* What I did this week: fixed issue with multiple entries in info surveys, tweaked issue with number of PNMS being matched
+* What I did this week: fixed issue with multiple entries in info surveys, resolved bug with number of PNMS being matched
 * What I plan for next week: meet with group to discuss final steps
 * Blockers faced: smooth sailing this week
 
