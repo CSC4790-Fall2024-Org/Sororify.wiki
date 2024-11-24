@@ -90,6 +90,11 @@ Any blockers you are facing: Just the server thing, but Julia is helping to trou
 jdob: ✅ 
 
 ## Nov 17 - Nov 23
+What you accomplished last week: Didn't do much, had a busy week
+
+What you’re aiming to do next week: Meeting with Amitha tomorrow to sort out the pins
+
+Any blockers you are facing: None!
 
 ## Nov 24 - Nov 30
 
