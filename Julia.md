@@ -72,6 +72,10 @@ jdob: ✅
 
 ## Nov 17 - Nov 23
 
+What you accomplished last week: created views for the different chapter members 
+What you’re aiming to do next week: Finish RBAC capabilities  
+Any blockers you are facing: Not at this time 
+
 ## Nov 24 - Nov 30
 
 Thanksgiving Break, no status needed
