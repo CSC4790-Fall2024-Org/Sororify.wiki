@@ -70,6 +70,8 @@ jdob: ✅
 * What I plan for next week: meet with group to discuss final steps
 * Blockers faced: smooth sailing this week
 
+jdob: ✅ 
+
 ## Nov 24 - Nov 30
 
 Thanksgiving Break, no status needed
