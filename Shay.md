@@ -96,6 +96,8 @@ What you’re aiming to do next week: Meeting with Amitha tomorrow to sort out t
 
 Any blockers you are facing: None!
 
+jdob: ✅ 
+
 ## Nov 24 - Nov 30
 
 Thanksgiving Break, no status needed
