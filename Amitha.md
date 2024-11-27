@@ -94,6 +94,7 @@ What I hope to accomplish next week: Shay and I are meeting to hopefully finaliz
 
 Blockers: none
 
+jdob: ✅ 
 
 ## Nov 24 - Nov 30
 
