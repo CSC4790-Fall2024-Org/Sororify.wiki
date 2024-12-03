@@ -74,3 +74,6 @@ jdob: ✅
 ## Nov 24 - Nov 30
 Thanksgiving Break, no status needed
 ## Dec 1 - Dec 7
+This week: Added logic so that the PNM survey can only be submitted once per PNM. Edited the HTML view to show an error if a PNM attempts a double submit. Wrote lightning talk, created slides, wrote abstract, and edited final poster. <br/>
+Next week: Nothing!! <br/>
+Blockers: Struggled with getting the error to display without the survey auto-reloading, but eventually solved the issue with a state variable!
