@@ -77,3 +77,6 @@ jdob: ✅
 Thanksgiving Break, no status needed
 
 ## Dec 1 - Dec 7
+* What I did this week: testing functionality, worked on poster, practiced lightning talk, and prepped for sprint 3 presentation
+* What I plan for next week: n/a
+* Blockers faced: n/a
