@@ -83,3 +83,7 @@ jdob: ✅
 Thanksgiving Break, no status needed
 
 ## Dec 1 - Dec 7
+
+What you accomplished last week: added pin functionality for secure login for superadmin, chairs, members. Created superadmin role and created views. for it. 
+What you’re aiming to do next week: Nothing! 
+Any blockers you are facing: None!
