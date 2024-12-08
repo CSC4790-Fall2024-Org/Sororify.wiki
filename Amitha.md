@@ -101,3 +101,6 @@ jdob: ✅
 Thanksgiving Break, no status needed
 
 ## Dec 1 - Dec 7
+
+What I accomplished this week: finished code with julia, started poster, practiced talk, did a lot of testing.  
+
